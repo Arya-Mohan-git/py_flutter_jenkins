@@ -1,14 +1,19 @@
 pipeline {
     agent any
 
+    environment {
+        PATH = "/home/aryas/flutter/bin:${env.PATH}"
+    }
+
+    
     stages {
 
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/Arya-Mohan-git/py_flutter_jenkins.git'
-            }
-        }
+        // stage('Checkout') {
+        //     steps {
+        //         git branch: 'main',
+        //             url: 'https://github.com/Arya-Mohan-git/py_flutter_jenkins.git'
+        //     }
+        // }
 
         stage('Install Dependencies') {
             steps {
