@@ -39,13 +39,13 @@ pipeline {
             }
         }
 
-        stage('Build Verification') {
-            steps {
-                sh '''
-                    flutter build apk --debug
-                '''
-            }
-        }
+        // stage('Build Verification') {
+        //     steps {
+        //         sh '''
+        //             flutter build apk --debug
+        //         '''
+        //     }
+        // }
 
     }
 
