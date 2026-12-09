@@ -42,7 +42,7 @@ pipeline {
         stage('Build Verification') {
             steps {
                 sh '''
-                    dart compile exe bin/main.dart || true
+                    dart format --output=none --set-exit-if-changed 
                 '''
             }
         }
